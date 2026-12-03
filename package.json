@@ -1,0 +1,30 @@
+{
+  "name": "open-stats-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP servers for UK and European official statistics: ONS and Nomis, Eurostat, and the UK Data Service catalogue",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/ons"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -b packages/core packages/ons",
+    "typecheck": "tsc -b packages/core packages/ons --noEmit",
+    "test": "node --conditions=open-stats-source --test \"packages/*/test/**/*.test.ts\"",
+    "test:live": "node --conditions=open-stats-source --test \"packages/*/test/**/*.live.test.ts\""
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sirk-code87/open-stats-mcp.git"
+  }
+}

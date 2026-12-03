@@ -1,0 +1,38 @@
+[
+  {
+    "name": "search-cdid-l55o",
+    "url": "https://api.beta.ons.gov.uk/v1/search?content_type=timeseries&cdids=L55O"
+  },
+  {
+    "name": "search-cdid-mgsx",
+    "url": "https://api.beta.ons.gov.uk/v1/search?content_type=timeseries&cdids=MGSX"
+  },
+  {
+    "name": "search-cdid-abmi",
+    "url": "https://api.beta.ons.gov.uk/v1/search?content_type=timeseries&cdids=ABMI"
+  },
+  {
+    "name": "search-cdid-zzzz",
+    "url": "https://api.beta.ons.gov.uk/v1/search?content_type=timeseries&cdids=ZZZZ"
+  },
+  {
+    "name": "search-q-unemployment-rate",
+    "url": "https://api.beta.ons.gov.uk/v1/search?content_type=timeseries&q=unemployment%20rate&limit=40"
+  },
+  {
+    "name": "data-l55o-mm23",
+    "url": "https://api.beta.ons.gov.uk/v1/data?uri=/economy/inflationandpriceindices/timeseries/l55o/mm23"
+  },
+  {
+    "name": "data-mgsx-lms",
+    "url": "https://api.beta.ons.gov.uk/v1/data?uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms"
+  },
+  {
+    "name": "data-abmi-pn2",
+    "url": "https://api.beta.ons.gov.uk/v1/data?uri=/economy/grossdomesticproductgdp/timeseries/abmi/pn2"
+  },
+  {
+    "name": "search-q-food-cpi-annual-rate",
+    "url": "https://api.beta.ons.gov.uk/v1/search?content_type=timeseries&q=food%20cpi%20annual%20rate&limit=40"
+  }
+]

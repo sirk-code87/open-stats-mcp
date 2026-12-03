@@ -1,0 +1,30 @@
+{
+  "name": "@open-stats-mcp/core",
+  "version": "0.1.0",
+  "description": "Shared plumbing for the open-stats-mcp servers: HTTP with rate limiting and retries, TTL cache, and tool-result shaping",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "open-stats-source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "^4.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sirk-code87/open-stats-mcp.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/sirk-code87/open-stats-mcp#readme",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@open-stats-mcp/ons",
+  "version": "0.1.0",
+  "description": "Unofficial MCP server for UK Office for National Statistics data: headline time series, datasets, the 2021 Census and Nomis",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "open-stats-ons": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "open-stats-source": "./src/server.ts",
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@open-stats-mcp/core": "0.1.0",
+    "zod": "^4.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sirk-code87/open-stats-mcp.git",
+    "directory": "packages/ons"
+  },
+  "homepage": "https://github.com/sirk-code87/open-stats-mcp#readme",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
